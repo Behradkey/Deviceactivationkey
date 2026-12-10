@@ -1,66 +1,102 @@
-[
-    {
-        "device_id": "5cf18de40d2618e5",
-        "key": "11",
-        "expirydate": "31-12-2027",
-        "Allowoffline": true
+{
+  "users": {
+    "CYBER-001": {
+      "user": "Player1",
+      "status": "ACTIVE",
+      "validity": "30-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "5cf18de40d2618e5": {
+          "deviceId": "5cf18de40d2618e5",
+          "deviceNumber": 1,
+          "time": "2026-11-09 18:00:00"
+        }
+      }
     },
-    {
-        "device_id": "b009fddd592a72b3",
-        "key": "1",
-        "expirydate": "15-06-2029",
-        "Allowoffline": false
+        "CYBER-002": {
+      "user": "Player2",
+      "status": "ACTIVE",
+      "validity": "30-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "0edf836f84cff735": {
+          "deviceId": "0edf836f84cff735",
+          "deviceNumber": 1,
+          "time": "2026-11-10 06:57:00"
+        }
+      }
     },
-        {
-        "device_id": "195cb976f1d2f181",
-        "key": "warzon",
-        "expirydate": "15-06-2029",
-        "Allowoffline": false
-        },
-    
-        {
-        "device_id": "d4775b63b2194dae",
-        "key": "cyber1",
-        "expirydate": "15-09-2026",
-        "Allowoffline": false
-        },
-    {
-        "device_id": "72c81da637d130ef",
-        "key": "cyber2",
-        "expirydate": "15-09-2030",
-        "Allowoffline": false
+    "1cyber": {
+      "user": "Player10",
+      "status": "ACTIVE",
+      "validity": "10-12-2027 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "812f3f240393ac74": {
+          "deviceId": "602e97f6f3b9d317",
+          "deviceNumber": 1,
+          "time": "2027-11-10 20:23:00"
+        }
+      }
     },
-    
-    {
-        "device_id": "b218902bae96f72b",
-        "key": "cyber3",
-        "expirydate": "8-10-2026",
-        "Allowoffline": false
+    "CYBER-002": {
+      "user": "Player2",
+      "status": "ACTIVE",
+      "validity": "30-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "0edf836f84cff735": {
+          "deviceId": "0edf836f84cff735",
+          "deviceNumber": 1,
+          "time": "2026-11-10 06:57:00"
+        }
+      }
     },
-    
-    {
-        "device_id": "920c16d0f063bce0",
-        "key": "cyber4",
-        "expirydate": "8-11-2026",
-        "Allowoffline": false
+    "CYBER-003": {
+      "user": "Player3",
+      "status": "ACTIVE",
+      "validity": "10-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "812f3f240393ac74": {
+          "deviceId": "812f3f240393ac74",
+          "deviceNumber": 1,
+          "time": "2026-11-10 20:23:00"
+        }
+      }
     },
-    {
-        "device_id": "72c81da637d130ef",
-        "key": "cyber5",
-        "expirydate": "8-11-2030",
-        "Allowoffline": false
+    "CYBER-0yooz": {
+      "user": "Player3",
+      "status": "ACTIVE",
+      "validity": "10-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "23dfc2bf5d05a893": {
+          "deviceId": "23dfc2bf5d05a893",
+          "deviceNumber": 1,
+          "time": "2026-11-10 20:23:00"
+        }
+      }
     },
-    {
-        "device_id": "3607e3b0376d02ad",
-        "key": "cyber6",
-        "expirydate": "8-11-2030",
-        "Allowoffline": false
-    },
-    {
-        "device_id": "6b11a3f7458939e2",
-        "key": "cyber7",
-        "expirydate": "8-11-2030",
-        "Allowoffline": false
+    "CYBER-004": {
+      "user": "Player4",
+      "status": "ACTIVE",
+      "validity": "30-12-2026 23:59:59",
+      "maxDevices": 1,
+      "deviceCount": 1,
+      "devices": {
+        "5fe52f222dc240ff": {
+          "deviceId": "5fe52f222dc240ff",
+          "deviceNumber": 1,
+          "time": "2026-11-11 17:58:00"
+        }
+      }
     }
-    
-]
+  }
+}
