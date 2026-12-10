@@ -1,102 +1,16 @@
 {
-  "users": {
-    "CYBER-001": {
-      "user": "Player1",
-      "status": "ACTIVE",
-      "validity": "30-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "5cf18de40d2618e5": {
-          "deviceId": "5cf18de40d2618e5",
-          "deviceNumber": 1,
-          "time": "2026-11-09 18:00:00"
-        }
+  "CYBER-003": {
+    "user": "Player3",
+    "status": "ACTIVE",
+    "validity": "10-12-2027 23:59:59",
+    "maxDevices": 1,
+    "deviceCount": 1,
+    "devices": [
+      {
+        "deviceId": "812f3f240393ac74",
+        "deviceNumber": 1,
+        "time": "10-12-2026 00:00:00"
       }
-    },
-        "CYBER-002": {
-      "user": "Player2",
-      "status": "ACTIVE",
-      "validity": "30-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "0edf836f84cff735": {
-          "deviceId": "0edf836f84cff735",
-          "deviceNumber": 1,
-          "time": "2026-11-10 06:57:00"
-        }
-      }
-    },
-    "1cyber": {
-      "user": "Player10",
-      "status": "ACTIVE",
-      "validity": "10-12-2027 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "812f3f240393ac74": {
-          "deviceId": "602e97f6f3b9d317",
-          "deviceNumber": 1,
-          "time": "2027-11-10 20:23:00"
-        }
-      }
-    },
-    "CYBER-002": {
-      "user": "Player2",
-      "status": "ACTIVE",
-      "validity": "30-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "0edf836f84cff735": {
-          "deviceId": "0edf836f84cff735",
-          "deviceNumber": 1,
-          "time": "2026-11-10 06:57:00"
-        }
-      }
-    },
-    "CYBER-003": {
-      "user": "Player3",
-      "status": "ACTIVE",
-      "validity": "10-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "812f3f240393ac74": {
-          "deviceId": "812f3f240393ac74",
-          "deviceNumber": 1,
-          "time": "2026-11-10 20:23:00"
-        }
-      }
-    },
-    "CYBER-0yooz": {
-      "user": "Player3",
-      "status": "ACTIVE",
-      "validity": "10-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "23dfc2bf5d05a893": {
-          "deviceId": "23dfc2bf5d05a893",
-          "deviceNumber": 1,
-          "time": "2026-11-10 20:23:00"
-        }
-      }
-    },
-    "CYBER-004": {
-      "user": "Player4",
-      "status": "ACTIVE",
-      "validity": "30-12-2026 23:59:59",
-      "maxDevices": 1,
-      "deviceCount": 1,
-      "devices": {
-        "5fe52f222dc240ff": {
-          "deviceId": "5fe52f222dc240ff",
-          "deviceNumber": 1,
-          "time": "2026-11-11 17:58:00"
-        }
-      }
-    }
+    ]
   }
 }
